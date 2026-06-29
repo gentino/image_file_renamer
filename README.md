@@ -37,7 +37,7 @@ project/
 3. Open a terminal or command prompt.
 4. Run the program:
    ```bash
-   python filename.py
+   python file_namer.py
    ```
 5. The image files will be renamed automatically.
 
